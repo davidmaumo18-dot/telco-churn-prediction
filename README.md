@@ -1,6 +1,6 @@
-# Customer Churn Prediction (Telecom)
+# Customer Churn Prediction (Telco)
 
-Predicting which telecom customers are likely to leave, so a business can contact them before they do.
+Predicting which telco customers are likely to leave, so a business can contact them before they do.
 
 Completed as part of my Machine Learning internship with Saiket Systems.
 
